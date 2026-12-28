@@ -1,13 +1,12 @@
 {
  "data": "2026-12-29",
  "dimensione": 8686080,
- "file": "Kartpack-3.6.exe",
- "firma": "ec1ca1e02a78fc19af11e455939e643f47d7dc5d5865585b4d184e368e71c7aed0004b33236af12fa02e81ddda2bb5affb42ebd350c6a1a0d93a19a3ff2b3203",
+ "file": "Kartpack-3.7.exe",
+ "firma": "37780e64580ac6c0897124e266b72009fe1f34adbae1c59ebed739e4dac1fe3d7b22cb6ea633f3377099670c3f4472f837a3b165d02c280fa70d5c9ff76b8604",
  "novita": [
-  "Nuova sezione Schede: la scheda di lavorazione da compilare e stampare su un foglio A4",
-  "Il cartoncino si sceglie dal magazzino e si scarica da solo quando salvi la scheda",
-  "Per il cartone ondulato il programma chiede se scaricarlo subito o in un secondo momento"
+  "Scheda di lavorazione: nuova casella Posizione fustella, si riempie da sola quando scegli il codice fustella",
+  "Tolte le caselle Dimensioni in mm. e Fogli presi da magazzino"
  ],
- "sha256": "928759b0b19b0a478e2910aa81b57e9660c2be2ba8c9758ee9e3e3672204dbcb",
- "versione": "3.6"
+ "sha256": "973755e966c1396c2790d94a1b92b2e1616c503ca018005c4be625e140a2832f",
+ "versione": "3.7"
 }
