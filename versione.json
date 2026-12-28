@@ -1,0 +1,12 @@
+{
+ "data": "2026-12-28",
+ "dimensione": 8424960,
+ "file": "Kartpack-3.1.exe",
+ "firma": "683b071b785d74016373b73c0cb88526a70bdda78722c7099145a6acf675a9d782286016d51052fad3e4cf77572f6367a910c93251c96741b5b504f76a0c740a",
+ "novita": [
+  "Prima prova degli aggiornamenti automatici",
+  "Nessun'altra modifica: dati e utenti restano uguali"
+ ],
+ "sha256": "0af5985993898c827cec6a060603ac30c6825bc8f2dbadbd4502a4d0abeba134",
+ "versione": "3.1"
+}
