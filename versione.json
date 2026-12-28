@@ -1,12 +1,13 @@
 {
  "data": "2026-12-28",
- "dimensione": 8424960,
- "file": "Kartpack-3.1.exe",
- "firma": "683b071b785d74016373b73c0cb88526a70bdda78722c7099145a6acf675a9d782286016d51052fad3e4cf77572f6367a910c93251c96741b5b504f76a0c740a",
+ "dimensione": 8427520,
+ "file": "Kartpack-3.2.exe",
+ "firma": "75b27a9d862fe61478bb641a104ea86a856c942d2295a56e1e310c306e65a18a928dfff07767896cf7b4ec586c0d4d39763b4ab4e5f457959232f50f22f6d605",
  "novita": [
-  "Prima prova degli aggiornamenti automatici",
-  "Nessun'altra modifica: dati e utenti restano uguali"
+  "Lista riordino ora si chiama Nuovi ordini",
+  "In Nuovi ordini filtri per categoria, scegli gli articoli e correggi le quantità",
+  "In Magazzino, con Da riordinare acceso, puoi scegliere anche la categoria"
  ],
- "sha256": "0af5985993898c827cec6a060603ac30c6825bc8f2dbadbd4502a4d0abeba134",
- "versione": "3.1"
+ "sha256": "fbd3795ff84ccc2faccd86e366629b9fe1278c0a2fedba8196dbbb74ffefc738",
+ "versione": "3.2"
 }
