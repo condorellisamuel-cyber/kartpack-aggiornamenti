@@ -1,13 +1,14 @@
 {
  "data": "2026-12-28",
- "dimensione": 8427520,
- "file": "Kartpack-3.2.exe",
- "firma": "75b27a9d862fe61478bb641a104ea86a856c942d2295a56e1e310c306e65a18a928dfff07767896cf7b4ec586c0d4d39763b4ab4e5f457959232f50f22f6d605",
+ "dimensione": 8660480,
+ "file": "Kartpack-3.3.exe",
+ "firma": "79243f0d4abd6b58e7f3200e39e91d03d3e55bc79bd627ae81d3676e0074b26e8ed007537db35c8ff6b5443d94382063a83a894a8add8af8dbf3ad6a05727c0e",
  "novita": [
-  "Lista riordino ora si chiama Nuovi ordini",
-  "In Nuovi ordini filtri per categoria, scegli gli articoli e correggi le quantità",
-  "In Magazzino, con Da riordinare acceso, puoi scegliere anche la categoria"
+  "In Utenti c'è un codice QR per collegare i telefoni",
+  "iPhone: icona con il logo Kartpack sulla schermata Home, a schermo intero",
+  "Android: app Kartpack da scaricare dalla pagina di accesso",
+  "Il pulsante Copia ora funziona anche dagli altri PC e dai telefoni"
  ],
- "sha256": "fbd3795ff84ccc2faccd86e366629b9fe1278c0a2fedba8196dbbb74ffefc738",
- "versione": "3.2"
+ "sha256": "d6b56ce6072681ee63bf51746ea297c807a3fed1a552649b2293d81f55c2ddf3",
+ "versione": "3.3"
 }
