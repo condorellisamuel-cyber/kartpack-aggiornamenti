@@ -1,11 +1,11 @@
 {
  "data": "2026-12-29",
  "dimensione": 8686080,
- "file": "Kartpack-3.8.exe",
- "firma": "fed8e6bf699cd9d7b91e6957deb36eeee42974b99ef6d64af5223b7611dfd7050c2688d6f0732afe7113bf82c71c26de90a2009eae5274eea0ff8d840ab6e908",
+ "file": "Kartpack-3.9.exe",
+ "firma": "f58ec41948a86b323a2d11acb8ecaed7ea340957487eb28f1e070254aba619a1e2a13e19d06e36417cc64065dd3669a0279a0286bde2654bbb2a8948e1623306",
  "novita": [
-  "Nuovi ordini più pulito: solo codice, formato e quantità, senza frasi"
+  "Nuovi ordini: per il cartoncino compare anche la grammatura"
  ],
- "sha256": "0804c8c9c4f5cbfeb59232d092414d9e4121f1ff35377245bda6820ef26686e1",
- "versione": "3.8"
+ "sha256": "eac4692249430ebb3e94a02770d0f8e95c358172ffabfbadccaa5c08198d60a5",
+ "versione": "3.9"
 }
