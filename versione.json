@@ -1,13 +1,12 @@
 {
  "data": "2026-12-28",
- "dimensione": 8663040,
- "file": "Kartpack-3.4.exe",
- "firma": "d37bdb7597d82a9ff5f0e1862c0cba35bcf579e2cc0a60c1167b8d89d122aad682785515f9640c43d5ddaba1151c7c80a710fe0499dd042595409357381eac0d",
+ "dimensione": 8664064,
+ "file": "Kartpack-3.5.exe",
+ "firma": "685d373afed9926dea14543888cf6130f94695e9d82909ced9ff533a84db995c7c54a3a08df9489c575fe1230606ab74152bd025173fb4a0db331bbcd02c450a",
  "novita": [
-  "In Magazzino puoi selezionare più categorie insieme: si affiancano in colonne nella stessa finestra",
-  "Ogni colonna scorre da sola e mostra quanti articoli sono da riordinare",
-  "Anche in Nuovi ordini puoi scegliere più categorie"
+  "Ogni colonna del Magazzino ha la sua barra di ricerca: filtra solo quella colonna e lascia ferme le altre",
+  "La ricerca in Magazzino trova anche la grammatura, per esempio 300 70x100"
  ],
- "sha256": "a45bb2c40f9a9025c42b01c1e7cdea9478ebdee0cd52a885e8608a536d6abedb",
- "versione": "3.4"
+ "sha256": "853c4deacf9ef281c86f0213b698473e8143fcd7153449e0738cae1afe2ad83b",
+ "versione": "3.5"
 }
