@@ -1,12 +1,11 @@
 {
  "data": "2026-12-29",
  "dimensione": 8686080,
- "file": "Kartpack-3.7.exe",
- "firma": "37780e64580ac6c0897124e266b72009fe1f34adbae1c59ebed739e4dac1fe3d7b22cb6ea633f3377099670c3f4472f837a3b165d02c280fa70d5c9ff76b8604",
+ "file": "Kartpack-3.8.exe",
+ "firma": "fed8e6bf699cd9d7b91e6957deb36eeee42974b99ef6d64af5223b7611dfd7050c2688d6f0732afe7113bf82c71c26de90a2009eae5274eea0ff8d840ab6e908",
  "novita": [
-  "Scheda di lavorazione: nuova casella Posizione fustella, si riempie da sola quando scegli il codice fustella",
-  "Tolte le caselle Dimensioni in mm. e Fogli presi da magazzino"
+  "Nuovi ordini più pulito: solo codice, formato e quantità, senza frasi"
  ],
- "sha256": "973755e966c1396c2790d94a1b92b2e1616c503ca018005c4be625e140a2832f",
- "versione": "3.7"
+ "sha256": "0804c8c9c4f5cbfeb59232d092414d9e4121f1ff35377245bda6820ef26686e1",
+ "versione": "3.8"
 }
