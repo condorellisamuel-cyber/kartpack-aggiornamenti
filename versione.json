@@ -1,14 +1,13 @@
 {
  "data": "2026-12-28",
- "dimensione": 8660480,
- "file": "Kartpack-3.3.exe",
- "firma": "79243f0d4abd6b58e7f3200e39e91d03d3e55bc79bd627ae81d3676e0074b26e8ed007537db35c8ff6b5443d94382063a83a894a8add8af8dbf3ad6a05727c0e",
+ "dimensione": 8663040,
+ "file": "Kartpack-3.4.exe",
+ "firma": "d37bdb7597d82a9ff5f0e1862c0cba35bcf579e2cc0a60c1167b8d89d122aad682785515f9640c43d5ddaba1151c7c80a710fe0499dd042595409357381eac0d",
  "novita": [
-  "In Utenti c'è un codice QR per collegare i telefoni",
-  "iPhone: icona con il logo Kartpack sulla schermata Home, a schermo intero",
-  "Android: app Kartpack da scaricare dalla pagina di accesso",
-  "Il pulsante Copia ora funziona anche dagli altri PC e dai telefoni"
+  "In Magazzino puoi selezionare più categorie insieme: si affiancano in colonne nella stessa finestra",
+  "Ogni colonna scorre da sola e mostra quanti articoli sono da riordinare",
+  "Anche in Nuovi ordini puoi scegliere più categorie"
  ],
- "sha256": "d6b56ce6072681ee63bf51746ea297c807a3fed1a552649b2293d81f55c2ddf3",
- "versione": "3.3"
+ "sha256": "a45bb2c40f9a9025c42b01c1e7cdea9478ebdee0cd52a885e8608a536d6abedb",
+ "versione": "3.4"
 }
