@@ -1,12 +1,13 @@
 {
- "data": "2026-12-28",
- "dimensione": 8664064,
- "file": "Kartpack-3.5.exe",
- "firma": "685d373afed9926dea14543888cf6130f94695e9d82909ced9ff533a84db995c7c54a3a08df9489c575fe1230606ab74152bd025173fb4a0db331bbcd02c450a",
+ "data": "2026-12-29",
+ "dimensione": 8686080,
+ "file": "Kartpack-3.6.exe",
+ "firma": "ec1ca1e02a78fc19af11e455939e643f47d7dc5d5865585b4d184e368e71c7aed0004b33236af12fa02e81ddda2bb5affb42ebd350c6a1a0d93a19a3ff2b3203",
  "novita": [
-  "Ogni colonna del Magazzino ha la sua barra di ricerca: filtra solo quella colonna e lascia ferme le altre",
-  "La ricerca in Magazzino trova anche la grammatura, per esempio 300 70x100"
+  "Nuova sezione Schede: la scheda di lavorazione da compilare e stampare su un foglio A4",
+  "Il cartoncino si sceglie dal magazzino e si scarica da solo quando salvi la scheda",
+  "Per il cartone ondulato il programma chiede se scaricarlo subito o in un secondo momento"
  ],
- "sha256": "853c4deacf9ef281c86f0213b698473e8143fcd7153449e0738cae1afe2ad83b",
- "versione": "3.5"
+ "sha256": "928759b0b19b0a478e2910aa81b57e9660c2be2ba8c9758ee9e3e3672204dbcb",
+ "versione": "3.6"
 }
