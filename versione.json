@@ -1,12 +1,11 @@
 {
  "data": "2026-12-29",
  "dimensione": 8688128,
- "file": "Kartpack-4.0.exe",
- "firma": "702681edb957ecc9ed0a28a5886b36cb68aa6cf72c3cd615c38302f3fc074d93f8753d4f81bfbaf4252b516e546aac32287b61f7f7aa926432e9497a05311c01",
+ "file": "Kartpack-4.1.exe",
+ "firma": "e28e69fabd25338e001bae720a061cefce3b842cf73ef962a928c1d5c543da081f493abcbb279435457d2d73449a1d17b123374542979307605d089233440907",
  "novita": [
-  "Nuovi ordini: le categorie scelte si affiancano in colonne, come in Magazzino",
-  "Nuovi ordini: barra di ricerca in ogni colonna"
+  "Nuovi ordini: il testo per il fornitore sta sotto la colonna della sua categoria"
  ],
- "sha256": "8365e4010cedc1b61e85fd6d38a63382ec766931121319d601ab3b0c91d78cb6",
- "versione": "4.0"
+ "sha256": "4574317f69c8e2bc224bc6cf718d8e6a0e634797a96d7246f9e06834bbfe0058",
+ "versione": "4.1"
 }
