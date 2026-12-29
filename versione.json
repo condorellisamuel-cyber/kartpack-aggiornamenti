@@ -1,11 +1,13 @@
 {
  "data": "2026-12-29",
- "dimensione": 10545664,
- "file": "Kartpack-4.7.exe",
- "firma": "5e45ebb85f78c63ae67b7df81f5f445e57dc70430ca6c2f1c2888bcc3a7b2469c58ac1ef36a564c94ca68825168604a3f38523f4d1e935b98351b8fd8b77320c",
+ "dimensione": 10549248,
+ "file": "Kartpack-4.8.exe",
+ "firma": "5390bf61ec2b25b992d65b41e4ff12be4f8b792602ae8ed996c9a9c785738fd4350b687050ae13a7ace072e4441a8224856f95e9530a69df423ab1b141a7ff0c",
  "novita": [
-  "Fustelle: si leggono anche gli EPS in formato PostScript"
+  "Magazzino: si può importare un inventario già preparato, per esempio quello del cartone ondulato",
+  "Articoli: nuovi campi Pedane e Data di arrivo",
+  "Cartone ondulato: la stessa tipologia può comparire in più articoli"
  ],
- "sha256": "d44bdcdeb296b1d6637a0f2e5a27a7130d4eca4e45bb1f353f91e9cec0d3fd7d",
- "versione": "4.7"
+ "sha256": "e6eee4d9198c26ba7851d37e847a9be1bcce83f8611da420dc43f925b3889d79",
+ "versione": "4.8"
 }
