@@ -1,11 +1,12 @@
 {
  "data": "2026-12-29",
- "dimensione": 8706048,
- "file": "Kartpack-4.5.exe",
- "firma": "d6f5e5df163339b3a515ff4d06b5300b7d5c2e760fceb968357bd6f9ac59b991e4cc8af09bed0107c0901fd7955652e2365916ec8bcdfaea9206a9a650ae6309",
+ "dimensione": 10534912,
+ "file": "Kartpack-4.6.exe",
+ "firma": "d759fb6185949c20b4edd122a9dd302a1ba608acc416c2b3e012f14ba95c81bb443fd4f8bd7743e9962fe93e557950b5ef6d805a276e9ad96711703fa2644f05",
  "novita": [
-  "Il pulsante Ordine confermato compare solo quando c'è un ordine confermato in attesa"
+  "Fustelle: si possono caricare i tracciati in PDF e in EPS",
+  "Fustelle: nuovo pulsante Carica tracciati, prende una cartella intera e abbina i file alle fustelle dal codice nel nome"
  ],
- "sha256": "e94ff733240689353b6abb875a2718981976bababe13c910f21e9b0a4fe054a8",
- "versione": "4.5"
+ "sha256": "3a812ab7eee445515cdf5312bd6db74c57f44a7f6c918a270e487f1c384c5116",
+ "versione": "4.6"
 }
