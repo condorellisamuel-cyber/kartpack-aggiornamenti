@@ -1,13 +1,12 @@
 {
  "data": "2026-12-29",
- "dimensione": 8703488,
- "file": "Kartpack-4.3.exe",
- "firma": "0d8249afd15539feb3187a0397c212dd07f5300c13bfe457e68a088cc2606a292d7d04f7573ed41787625a9ffb739bcb07498e84a97f42d2095238dfbc5ff40d",
+ "dimensione": 8706048,
+ "file": "Kartpack-4.4.exe",
+ "firma": "991118c11c243445e055263ad2c2626d69ec40ecf6a9ba06ab04efebe691c5bdf30bbc8e1980ce7a6fe1395d6d1e42d1f7f7ae6d6a89fb59fcb4fd609783b602",
  "novita": [
-  "Nuovi ordini: pulsante Conferma ordine, gli articoli ordinati escono da Da riordinare",
-  "In Magazzino gli articoli ordinati hanno la scritta verde ORDINATO con la data",
-  "Nuovo pulsante verde Ordine confermato con tutti gli ordini in attesa e quelli arrivati"
+  "Consegne: descrizione prodotto e quantità, anche più prodotti nella stessa consegna",
+  "Menu nel nuovo ordine: Magazzino, Fustelle, Schede, Resoconto, Consegne, Utenti"
  ],
- "sha256": "135a084f95609122cafa8c5931f30f883508b79b760170c5d06bd4b366af5925",
- "versione": "4.3"
+ "sha256": "01fd22688cd78a3e94dd099cc61bde909b61a1aeb3303e90231f79cbfe214254",
+ "versione": "4.4"
 }
