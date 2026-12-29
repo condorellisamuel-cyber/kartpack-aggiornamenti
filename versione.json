@@ -1,12 +1,13 @@
 {
  "data": "2026-12-29",
- "dimensione": 8698880,
- "file": "Kartpack-4.2.exe",
- "firma": "5da6ceb5946f1b79662fcd11dd240a1d78c292d5eaa9497d5a99b0f97a3e5b09526cd281d3af5e99b727b176c5db798ca06941945880d7423661b8ab3c83e20f",
+ "dimensione": 8703488,
+ "file": "Kartpack-4.3.exe",
+ "firma": "0d8249afd15539feb3187a0397c212dd07f5300c13bfe457e68a088cc2606a292d7d04f7573ed41787625a9ffb739bcb07498e84a97f42d2095238dfbc5ff40d",
  "novita": [
-  "Nuova sezione Consegne: cliente, luogo, furgone o camion, autista e pedane EPAL o non EPAL",
-  "Resoconto giornaliero delle consegne, separato da quello del magazzino, da stampare o copiare"
+  "Nuovi ordini: pulsante Conferma ordine, gli articoli ordinati escono da Da riordinare",
+  "In Magazzino gli articoli ordinati hanno la scritta verde ORDINATO con la data",
+  "Nuovo pulsante verde Ordine confermato con tutti gli ordini in attesa e quelli arrivati"
  ],
- "sha256": "6ac9b79bca504fc9abc9e0ab66f676edb5292e5d4a086beca5850396ae9e5fc2",
- "versione": "4.2"
+ "sha256": "135a084f95609122cafa8c5931f30f883508b79b760170c5d06bd4b366af5925",
+ "versione": "4.3"
 }
