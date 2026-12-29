@@ -1,13 +1,12 @@
 {
  "data": "2026-12-29",
- "dimensione": 10549248,
- "file": "Kartpack-4.8.exe",
- "firma": "5390bf61ec2b25b992d65b41e4ff12be4f8b792602ae8ed996c9a9c785738fd4350b687050ae13a7ace072e4441a8224856f95e9530a69df423ab1b141a7ff0c",
+ "dimensione": 10549760,
+ "file": "Kartpack-4.9.exe",
+ "firma": "102ce8c98509bd330d7956dfd98793f8e45d42c6c1585284e0f6f9a757d7e55fbdb067318414be561a8d80d7c2a20e7c4a17844a7a6c90b6386115d7eb222505",
  "novita": [
-  "Magazzino: si può importare un inventario già preparato, per esempio quello del cartone ondulato",
-  "Articoli: nuovi campi Pedane e Data di arrivo",
-  "Cartone ondulato: la stessa tipologia può comparire in più articoli"
+  "Cartone ondulato: il titolo ora è codice e formato, cliente o descrizione stanno sotto",
+  "Cartone ondulato: ordinato per codice, la descrizione non è più obbligatoria"
  ],
- "sha256": "e6eee4d9198c26ba7851d37e847a9be1bcce83f8611da420dc43f925b3889d79",
- "versione": "4.8"
+ "sha256": "1e2fd0e2ef664ce2cd3d84633e7fd1db5676acb9a2c03b9036e00f23ede4ff81",
+ "versione": "4.9"
 }
