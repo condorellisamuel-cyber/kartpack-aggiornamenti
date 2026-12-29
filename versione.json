@@ -1,11 +1,12 @@
 {
  "data": "2026-12-29",
- "dimensione": 8686080,
- "file": "Kartpack-3.9.exe",
- "firma": "f58ec41948a86b323a2d11acb8ecaed7ea340957487eb28f1e070254aba619a1e2a13e19d06e36417cc64065dd3669a0279a0286bde2654bbb2a8948e1623306",
+ "dimensione": 8688128,
+ "file": "Kartpack-4.0.exe",
+ "firma": "702681edb957ecc9ed0a28a5886b36cb68aa6cf72c3cd615c38302f3fc074d93f8753d4f81bfbaf4252b516e546aac32287b61f7f7aa926432e9497a05311c01",
  "novita": [
-  "Nuovi ordini: per il cartoncino compare anche la grammatura"
+  "Nuovi ordini: le categorie scelte si affiancano in colonne, come in Magazzino",
+  "Nuovi ordini: barra di ricerca in ogni colonna"
  ],
- "sha256": "eac4692249430ebb3e94a02770d0f8e95c358172ffabfbadccaa5c08198d60a5",
- "versione": "3.9"
+ "sha256": "8365e4010cedc1b61e85fd6d38a63382ec766931121319d601ab3b0c91d78cb6",
+ "versione": "4.0"
 }
