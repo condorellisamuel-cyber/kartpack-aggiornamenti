@@ -1,11 +1,12 @@
 {
  "data": "2026-12-29",
- "dimensione": 8688128,
- "file": "Kartpack-4.1.exe",
- "firma": "e28e69fabd25338e001bae720a061cefce3b842cf73ef962a928c1d5c543da081f493abcbb279435457d2d73449a1d17b123374542979307605d089233440907",
+ "dimensione": 8698880,
+ "file": "Kartpack-4.2.exe",
+ "firma": "5da6ceb5946f1b79662fcd11dd240a1d78c292d5eaa9497d5a99b0f97a3e5b09526cd281d3af5e99b727b176c5db798ca06941945880d7423661b8ab3c83e20f",
  "novita": [
-  "Nuovi ordini: il testo per il fornitore sta sotto la colonna della sua categoria"
+  "Nuova sezione Consegne: cliente, luogo, furgone o camion, autista e pedane EPAL o non EPAL",
+  "Resoconto giornaliero delle consegne, separato da quello del magazzino, da stampare o copiare"
  ],
- "sha256": "4574317f69c8e2bc224bc6cf718d8e6a0e634797a96d7246f9e06834bbfe0058",
- "versione": "4.1"
+ "sha256": "6ac9b79bca504fc9abc9e0ab66f676edb5292e5d4a086beca5850396ae9e5fc2",
+ "versione": "4.2"
 }
