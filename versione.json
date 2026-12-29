@@ -1,12 +1,11 @@
 {
  "data": "2026-12-29",
- "dimensione": 10534912,
- "file": "Kartpack-4.6.exe",
- "firma": "d759fb6185949c20b4edd122a9dd302a1ba608acc416c2b3e012f14ba95c81bb443fd4f8bd7743e9962fe93e557950b5ef6d805a276e9ad96711703fa2644f05",
+ "dimensione": 10545664,
+ "file": "Kartpack-4.7.exe",
+ "firma": "5e45ebb85f78c63ae67b7df81f5f445e57dc70430ca6c2f1c2888bcc3a7b2469c58ac1ef36a564c94ca68825168604a3f38523f4d1e935b98351b8fd8b77320c",
  "novita": [
-  "Fustelle: si possono caricare i tracciati in PDF e in EPS",
-  "Fustelle: nuovo pulsante Carica tracciati, prende una cartella intera e abbina i file alle fustelle dal codice nel nome"
+  "Fustelle: si leggono anche gli EPS in formato PostScript"
  ],
- "sha256": "3a812ab7eee445515cdf5312bd6db74c57f44a7f6c918a270e487f1c384c5116",
- "versione": "4.6"
+ "sha256": "d44bdcdeb296b1d6637a0f2e5a27a7130d4eca4e45bb1f353f91e9cec0d3fd7d",
+ "versione": "4.7"
 }

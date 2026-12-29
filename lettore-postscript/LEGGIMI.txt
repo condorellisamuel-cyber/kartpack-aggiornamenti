@@ -1,0 +1,5 @@
+Lettore dei file EPS in formato PostScript, usato da Kartpack.
+
+E' Ghostscript (GhostPDL) 10.08.1, copyright Artifex Software, distribuito con licenza GNU AGPL versione 3 (vedi LICENSE).
+I file sono quelli originali, senza modifiche (gs.wasm e' solo compresso con gzip), del pacchetto npm @okathira/ghostpdl-wasm 10.8.1.
+Codice sorgente: https://github.com/okathira/ghostpdl-wasm (con il sorgente di GhostPDL usato) e https://ghostscript.com/releases/
