@@ -1,13 +1,13 @@
 {
  "data": "2026-12-30",
- "dimensione": 10571776,
- "file": "Kartpack-5.0.exe",
- "firma": "5ae9a8f517b7bd2827806e5b9669681bfe915ff16b0d099c7b74f865fc0cd42a3229bf0cf9c9d311f483eb760b303f11eb8388467b5870f7816809ca0b905a02",
+ "dimensione": 10572288,
+ "file": "Kartpack-5.1.exe",
+ "firma": "6e68504ba0b73f937f9601b82883a60a8c9f279489c6e906291e87f2bd2827e48bb03ba3b9233e5630f5a328bdbe24d1648e5a355194cd4815abe3eb59ce580e",
  "novita": [
-  "Tracciati: ora si leggono anche i file .ai di Illustrator, con l'anteprima",
-  "Nuova sezione Storico movimenti, separata per cartoncino e cartone ondulato: quando un articolo arriva a zero trovi cliente, lavoro, quantità e data",
-  "Scarico di cartoncino e ondulato: si possono scrivere cliente e lavoro"
+  "Fustelle: la resa per foglio accetta anche il +, per esempio 1+2 o 1+1",
+  "Tracciati: si leggono anche i file .ai di Illustrator, con l'anteprima",
+  "Storico movimenti, separato per cartoncino e cartone ondulato"
  ],
- "sha256": "c7daa06abaa538139a872e77c200d34a79ceef74ed332ba9f1be068b280f52bb",
- "versione": "5.0"
+ "sha256": "d83333f25a17bc2b8614e0d159ddc709ccc6686e66bf53811bae9f5277bf430a",
+ "versione": "5.1"
 }
