@@ -1,12 +1,11 @@
 {
  "data": "2026-12-30",
  "dimensione": 10575872,
- "file": "Kartpack-5.5.exe",
- "firma": "537e70536c185f466187edfa9a0496bc8e0d3e737748f818ff8a73f0c6c6bb3750d40b8224ab21c339581f0abc97844f3220da8e28f967edfe22a1e45ea93a07",
+ "file": "Kartpack-5.6.exe",
+ "firma": "e80fb68187daa91cb8f276f742c4e63fd69c17f938de471b301c9567315ecd7d2cf9a70fd9b832e45b4b9d51bd6f3ae1383ddd3d2c57a6c18a4d51680711dd0c",
  "novita": [
-  "Cartoncino: aggiunti i Kili, calcolati da formato, grammatura e giacenza oppure scritti a mano",
-  "Unità: resta solo fogli"
+  "Fustelle: la resa per foglio accetta anche la barra, per esempio 1/2"
  ],
- "sha256": "0f6632ae1135f62b987539b129388ed2162df471f87b44a87b1a0dcc8d068b9d",
- "versione": "5.5"
+ "sha256": "ae2bf1454b66c4745f60a8090eb82b2c13a09bc0b4e32bb0f9eb8747dad48aa8",
+ "versione": "5.6"
 }
