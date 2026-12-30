@@ -1,12 +1,12 @@
 {
  "data": "2026-12-30",
  "dimensione": 10573824,
- "file": "Kartpack-5.2.exe",
- "firma": "c007b6684a1918f4431000335af96c23aabc56bfb76a200d6afc6386a19e637edecd1c335e7b86e2869ea0d832217a2754fba99f1e14eba975dad109de292407",
+ "file": "Kartpack-5.3.exe",
+ "firma": "d728da78759ab79dab3282536989188c2f134de78351c643e08a25ad5f34e30d29f36fc44a8432d6cced7c8043ab83098835ed2eb7e7b80eed823b40eb5c590d",
  "novita": [
-  "Magazzino diviso in sezioni separate: Cartoncino, Ondulato e Altri materiali (colle, imballi)",
-  "Nuovi ordini e ordini confermati separati per ogni sezione"
+  "Tolta la sezione Consegne: quelle già registrate restano conservate",
+  "Magazzino diviso in Cartoncino, Ondulato e Altri materiali"
  ],
- "sha256": "8f6c5d5f204b2e9289b536204ad6d1f332321c6775fcee594acbedc027b174f9",
- "versione": "5.2"
+ "sha256": "1fa40be8b395cb760c3b0f64517df952075ec40757b4506bcf802a4791425255",
+ "versione": "5.3"
 }
