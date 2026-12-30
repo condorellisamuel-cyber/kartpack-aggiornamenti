@@ -1,12 +1,12 @@
 {
  "data": "2026-12-30",
- "dimensione": 10573824,
- "file": "Kartpack-5.4.exe",
- "firma": "af8468be86763a8e07538d59e7afe8836650e6f081101e2bc114b23087367d60d6a3d238defe9f69bd12fb06cae1311192e538e36951dd3c4bfdf4a4127c720c",
+ "dimensione": 10575872,
+ "file": "Kartpack-5.5.exe",
+ "firma": "537e70536c185f466187edfa9a0496bc8e0d3e737748f818ff8a73f0c6c6bb3750d40b8224ab21c339581f0abc97844f3220da8e28f967edfe22a1e45ea93a07",
  "novita": [
-  "Tolta la sezione Altri materiali: i nuovi articoli sono solo Cartoncino o Ondulato",
-  "Il cartone ondulato ora si chiama Ondulato"
+  "Cartoncino: aggiunti i Kili, calcolati da formato, grammatura e giacenza oppure scritti a mano",
+  "Unità: resta solo fogli"
  ],
- "sha256": "d33363a4c1b4477e032d4def487bf5f9cc278d5964c33e611a5763867d685b1c",
- "versione": "5.4"
+ "sha256": "0f6632ae1135f62b987539b129388ed2162df471f87b44a87b1a0dcc8d068b9d",
+ "versione": "5.5"
 }
